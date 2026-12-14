@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LLMDementia is a research prototype exploring the integration of personal health record data and patient-reported surveys to support dementia risk assessment and prevention research.">
+  <title>LLMDementia | Research Prototype</title>
+  <style>
+    :root { --navy:#17324d; --blue:#2b6f91; --pale:#eef5f8; --ink:#263746; --muted:#607382; --line:#d9e4ea; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); line-height:1.65; background:#fff; }
+    header { background:linear-gradient(120deg,#17324d,#286783); color:white; padding:64px 24px 58px; }
+    .wrap { max-width:1020px; margin:0 auto; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.13em; font-size:12px; font-weight:bold; opacity:.85; }
+    h1 { font-size:clamp(38px,6vw,58px); line-height:1.08; margin:14px 0; }
+    header p { max-width:720px; font-size:18px; color:#e8f1f5; margin:0; }
+    main { padding:38px 24px 64px; }
+    section { padding:26px 0; border-bottom:1px solid var(--line); }
+    h2 { color:var(--navy); font-size:25px; margin:0 0 12px; }
+    p { margin:8px 0 14px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-top:18px; }
+    .card { background:var(--pale); border:1px solid var(--line); border-radius:12px; padding:20px; }
+    .card h3 { margin:0 0 8px; color:var(--navy); font-size:18px; }
+    .tag { display:inline-block; background:#e4f0f5; color:#245a76; border-radius:30px; padding:5px 11px; font-size:13px; margin:4px 5px 4px 0; }
+    .notice { background:#fff8e9; border-left:4px solid #d4a64b; padding:16px 18px; border-radius:4px; }
+    footer { background:#f5f8fa; border-top:1px solid var(--line); padding:24px; color:var(--muted); font-size:13px; }
+    a { color:var(--blue); }
+    @media (max-width:600px) { header { padding:48px 22px; } main { padding:24px 22px 48px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="eyebrow">Research Prototype</div>
+      <h1>LLMDementia</h1>
+      <p>Exploring how personal health record (PHR) data and patient-reported information can be brought together to support dementia risk assessment and prevention research.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Project Overview</h2>
+      <p>LLMDementia is a research prototype focused on integrating relevant health information from personal health records with patient-reported survey responses. The project explores how these complementary sources may help provide a more complete picture of factors relevant to dementia risk and prevention.</p>
+    </section>
+
+    <section>
+      <h2>Research Objectives</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>PHR Data Access</h3>
+          <p>Explore standards-based access to health information made available by participating healthcare systems, subject to their technical requirements and user authorization.</p>
+        </div>
+        <div class="card">
+          <h3>Survey Integration</h3>
+          <p>Combine clinical information with patient-reported context to explore gaps that may not be represented in electronic health records alone.</p>
+        </div>
+        <div class="card">
+          <h3>Risk & Prevention Research</h3>
+          <p>Investigate how integrated information could support research into dementia-related risk factors and personalized prevention opportunities.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Technical Approach</h2>
+      <p>The prototype is designed around a standards-based data integration approach. Where supported by a participating system, FHIR APIs and an authorization flow may be used to request health information with the individual's permission.</p>
+      <div>
+        <span class="tag">Personal Health Records</span>
+        <span class="tag">Patient-Reported Surveys</span>
+        <span class="tag">FHIR</span>
+        <span class="tag">User Authorization</span>
+        <span class="tag">Dementia Prevention Research</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Privacy & Data Use</h2>
+      <p>Access to any personal health information is intended to occur only through supported authorization mechanisms and in accordance with applicable platform requirements, research protocols, and institutional policies. This project website does not collect medical records or patient information.</p>
+      <div class="notice"><strong>Research use only.</strong> LLMDementia is a research prototype, not a medical device or clinical decision-support service. It does not provide medical diagnoses or replace advice from a qualified healthcare professional.</div>
+    </section>
+
+    <section>
+      <h2>Project Status</h2>
+      <p>This website provides a brief description of the research prototype. API availability, access permissions, and supported data resources depend on each healthcare system and are subject to separate review and approval.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">LLMDementia · Research prototype · This page is informational and does not provide medical advice.</div>
+  </footer>
+</body>
+</html>
